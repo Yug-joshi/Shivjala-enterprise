@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivajala International - Reliable Global Courier & Cargo Services from Vadodara</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Shivajala International provides premium air & sea cargo courier services from Vadodara to USA, UK, Canada, Australia, Europe & 200+ countries. Free doorstep pickup & customs support.">
+    <meta name="keywords" content="international courier vadodara, global cargo, excess baggage shipping, food courier USA, custom cleared courier gujarat">
+    
+    <!-- Tailwind CSS (v3 CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {   
+                    colors: {
+                        brand: {
+                            navy: '#0B192C',
+                            navyLight: '#1E3E62',
+                            purple: '#7D285F',
+                            purpleHover: '#601F49',
+                            gold: '#C28B3C',
+                            goldHover: '#A87630',
+                            slate: '#F4F6F9',
+                            ice: '#F0F4F8'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Premium Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Core CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-brand-slate text-slate-800 antialiased font-sans flex flex-col min-h-screen">
+
+    <!-- Sticky Glassmorphic Header -->
+    <header class="sticky top-0 z-50 glass-panel shadow-sm bg-white/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Brand Title -->
+                <a href="index.html" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-purple focus:ring-offset-2 rounded-lg p-1">
+                    <img src="./logo_opt.webp" alt="Shivajala Logo" class="h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+                    <div class="flex flex-col">
+                        <span class="text-lg font-bold tracking-tight text-brand-navy leading-tight" data-gu="શિવાજલા">SHIVAJALA</span>
+                        <span class="text-xs font-semibold text-brand-purple tracking-widest leading-none" data-gu="ઈન્ટરનેશનલ">INTERNATIONAL</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-sm font-semibold tracking-wider text-brand-purple border-b-2 border-brand-purple uppercase nav-link transition-colors duration-200" data-gu="હોમ">Home</a>
+                    <a href="about.html" class="text-sm font-semibold tracking-wider text-slate-700 hover:text-brand-purple uppercase nav-link transition-colors duration-200" data-gu="અમારા વિશે">About Us</a>
+                    <a href="services.html" class="text-sm font-semibold tracking-wider text-slate-700 hover:text-brand-purple uppercase nav-link transition-colors duration-200" data-gu="સેવાઓ">Services</a>
+                    <a href="contact.html" class="text-sm font-semibold tracking-wider text-slate-700 hover:text-brand-purple uppercase nav-link transition-colors duration-200" data-gu="સંપર્ક કરો">Contact Us</a>
+                </nav>
+
+                <!-- Desktop Header Buttons -->
+                <div class="hidden md:flex items-center gap-4">
+                    <!-- Language Toggle Button -->
+                    <button id="lang-toggle-btn" class="flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-full font-bold text-xs tracking-wider uppercase transition-all shadow-sm focus:outline-none">
+                        <span id="lang-flag" class="text-sm">🇮🇳</span>
+                        <span id="lang-text">ગુજરાતી</span>
+                    </button>
+                    
+                    <button class="trigger-quote-modal bg-brand-purple text-white hover:bg-brand-purpleHover px-6 py-2.5 rounded-full font-bold text-sm tracking-wider uppercase shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 focus:outline-none" data-gu="પૂછપરછ કરો">
+                        Inquire Now
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-slate-600 hover:text-brand-purple hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-purple" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-lg border-b border-slate-200 transition-all duration-300">
+            <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3 text-center shadow-lg">
+                <a href="index.html" class="block px-3 py-3 rounded-md text-base font-semibold text-brand-purple bg-slate-50" data-gu="હોમ">Home</a>
+                <a href="about.html" class="block px-3 py-3 rounded-md text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-purple" data-gu="અમારા વિશે">About Us</a>
+                <a href="services.html" class="block px-3 py-3 rounded-md text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-purple" data-gu="સેવાઓ">Services</a>
+                <a href="contact.html" class="block px-3 py-3 rounded-md text-base font-semibold text-slate-700 hover:bg-slate-50 hover:text-brand-purple" data-gu="સંપર્ક કરો">Contact Us</a>
+                
+                <!-- Mobile Language Selector -->
+                <button id="lang-toggle-btn-mobile" class="mx-auto flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 px-6 py-2.5 rounded-full font-bold text-xs tracking-wider uppercase transition-all shadow-sm focus:outline-none mt-2">
+                    <span class="lang-flag-val text-sm">🇮🇳</span>
+                    <span class="lang-text-val">ગુજરાતી</span>
+                </button>
+                
+                <button class="trigger-quote-modal block mx-auto max-w-xs mt-4 bg-brand-purple text-white py-3 rounded-full font-bold uppercase tracking-wider shadow w-full focus:outline-none" data-gu="મફત ક્વોટ મેળવો">
+                    Get a Free Quote
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-brand-navy via-[#11243C] to-brand-navy text-white overflow-hidden py-20 lg:py-28">
+        <!-- Floating ambient glowing shapes behind -->
+        <div class="absolute top-1/4 right-1/4 w-80 h-80 rounded-full bg-brand-purple/20 blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 left-1/4 w-80 h-80 rounded-full bg-brand-gold/10 blur-[120px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left Column - Text Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6 reveal reveal-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-brand-gold text-xs font-bold tracking-widest uppercase" data-gu="⚡ વૈશ્વિક લોજિસ્ટિક્સનું નવું સ્વરૂપ">
+                        ⚡ Global Logistics Reimagined
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight font-serif text-white">
+                        <span data-gu="વિદેશમાં વસતા તમારા સ્નેહીજનો સાથે જોડાઓ">Connecting Families Globally,</span> <br class="hidden sm:inline">
+                        <span class="bg-gradient-to-r from-brand-gold to-amber-200 bg-clip-text text-transparent" data-gu="સંપૂર્ણ સુરક્ષા સાથે ડિલિવરી">Delivering With Care</span>
+                    </h1>
+                    
+                    <p class="text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0" data-gu="વડોદરાથી ૨૦૦થી વધુ દેશોમાં સુરક્ષિત, વિશ્વસનીય અને અત્યંત ઝડપી પાર્સલ સેવાઓ. પછી ભલે તે વિદેશમાં ભણતા બાળકો માટે ઘરની મીઠાઈ હોય, વેપારી સામાન હોય કે વધારાનો સામાન હોય.">
+                        Safe, reliable, and lightning-fast parcel services from Vadodara to 200+ countries. 
+                        Whether it is homemade sweets for children studying abroad, critical exports, or excess student luggage, we guarantee standard-compliant transit.
+                    </p>
+                    
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+                        <button class="trigger-quote-modal bg-brand-gold hover:bg-brand-goldHover text-brand-navy font-extrabold px-8 py-4 rounded-full text-base tracking-wider uppercase shadow-xl transition-all duration-300 transform hover:-translate-y-1 focus:outline-none" data-gu="મફત ક્વોટ મેળવો">
+                            Get a Free Quote
+                        </button>
+                        
+                        <!-- Direct WhatsApp Hero Button -->
+                        <a href="https://wa.me/message/JCAJYDCCX75ZL1" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold px-8 py-4 rounded-full text-base tracking-wider uppercase shadow-xl transition-all duration-300 transform hover:-translate-y-1 flex items-center gap-2.5 focus:outline-none">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.63-1.03-5.118-2.905-6.993-1.876-1.875-4.357-2.903-6.997-2.904-5.431 0-9.856 4.418-9.86 9.86-.001 1.716.452 3.39 1.31 4.878l-.994 3.635 3.757-.962zm10.829-7.12c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                            </svg>
+                            <span data-gu="વોટ્સએપ ચેટ" data-en="WhatsApp Chat">WhatsApp Chat</span>
+                        </a>
+                    </div>
+                    
+                    <!-- Bullet Trust Badges -->
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 pt-8 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 text-sm text-slate-300">
+                            <svg class="w-5 h-5 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span data-gu="મફત ડોરસ્ટેપ પિકઅપ">Free Doorstep Pickup</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 text-sm text-slate-300">
+                            <svg class="w-5 h-5 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span data-gu="કસ્ટમ્સ ક્લિયરન્સ સપોર્ટ">Customs Support</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 text-sm text-slate-300 col-span-2 md:col-span-1">
+                            <svg class="w-5 h-5 text-brand-gold flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span data-gu="મોકલવામાં સરળતા">Easy Shipping</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Brand Showcase Mockup -->
+                <div class="lg:col-span-5 flex justify-center items-center w-full reveal scale-in delay-200">
+                    <div class="relative w-full max-w-md lg:max-w-lg premium-frame">
+                        <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-purple to-brand-gold rounded-2xl blur opacity-30 animate-pulse"></div>
+                        <div class="relative bg-brand-navy border-4 border-brand-navy rounded-2xl shadow-2xl overflow-hidden animate-float">
+                            <div class="bg-white p-12 sm:p-20 flex items-center justify-center min-h-[380px] lg:min-h-[440px] transition-all">
+                                <img src="./logo_opt.webp" alt="Shivajala Logo" class="w-64 sm:w-72 lg:w-80 h-auto object-contain select-none transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-brand-navy via-brand-navy/85 to-transparent p-5 text-center">
+                                <span class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-brand-gold" data-gu="વિશ્વાસ અને ગુણવત્તાનું પ્રતીક">Symbol of Trust & Quality</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Grid -->
+    <section class="py-20 bg-brand-slate border-y border-slate-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-3 max-w-3xl mx-auto mb-16 reveal reveal-top">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-brand-purple" data-gu="શા માટે શિવાજલા પસંદ કરવી?">Why Choose Shivajala?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy font-serif tracking-tight" data-gu="અનુભવી પરિવહનના ધોરણો">The Standards of Experienced Transit</h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Why 1 -->
+                <div class="glass-panel p-8 rounded-2xl shadow-sm border border-slate-200 hover-float reveal reveal-bottom">
+                    <div class="w-12 h-12 rounded-xl bg-brand-purple/10 flex items-center justify-center text-brand-purple mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2" data-gu="વૈશ્વિક નેટવર્ક">Worldwide Network</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed" data-gu="યુએસએ, યુકે, કેનેડા, ઓસ્ટ્રેલિયા, યુરોપ, યુએઈ અને ૨૦૦ થી વધુ દેશોને આવરી લેતું નેટવર્ક.">
+                        Optimized direct flight networks covering USA, UK, Canada, Australia, Europe, UAE, and over 200 countries seamlessly.
+                    </p>
+                </div>
+                <!-- Why 2 -->
+                <div class="glass-panel p-8 rounded-2xl shadow-sm border border-slate-200 hover-float reveal reveal-bottom delay-100">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2" data-gu="મફત ડોરસ્ટેપ પિકઅપ">Free Doorstep Pickup</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed" data-gu="વડોદરામાં તમારા ઘરે કે ઓફિસેથી સીધા જ કલેક્શનની સુવિધાનો આનંદ માણો.">
+                        Enjoy complete ease. We pick up parcels directly from your home or office in Vadodara.
+                    </p>
+                </div>
+                <!-- Why 3 -->
+                <div class="glass-panel p-8 rounded-2xl shadow-sm border border-slate-200 hover-float reveal reveal-bottom delay-200">
+                    <div class="w-12 h-12 rounded-xl bg-brand-purple/10 flex items-center justify-center text-brand-purple mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2" data-gu="વેક્યૂમ સીલ અને પેકિંગ">Vacuum Seal & Packing</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed" data-gu="ખોરાક અને તમામ સામગ્રીને તાજી રાખવા અને સુરક્ષિત રાખવા માટે ખાસ પ્રોફેશનલ વેક્યૂમ-સીલિંગ અને મજબૂત રક્ષણ.">
+                        Specialized professional vacuum-sealing and dual-wall reinforced protection to preserve and shield foods and items.
+                    </p>
+                </div>
+                <!-- Why 4 -->
+                <div class="glass-panel p-8 rounded-2xl shadow-sm border border-slate-200 hover-float reveal reveal-bottom delay-300">
+                    <div class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center text-brand-gold mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2" data-gu="કસ્ટમ્સ સપોર્ટ">Customs Support</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed" data-gu="અમે તમને સંપૂર્ણ દસ્તાવેજીકરણ, વર્ગીકરણ અને મુશ્કેલી-મુક્ત સરહદ મંજૂરી નિયમોમાં મદદ કરીએ છીએ.">
+                        We assist you with complete documentation, classification, and hassle-free international border clearance regulations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Promo Banner CTA -->
+    <section class="py-16 bg-white relative overflow-hidden">
+        <div class="absolute -right-24 -top-24 w-64 h-64 rounded-full bg-brand-gold/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-24 -bottom-24 w-64 h-64 rounded-full bg-brand-purple/20 blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-brand-purple text-xs font-bold tracking-widest uppercase" data-gu="🚀 ઝડપી ક્વોટ">
+                ⚡ Fast & Secure Quote
+            </span>
+            
+            <h3 class="text-3xl sm:text-4xl font-extrabold font-serif leading-tight text-brand-navy tracking-tight" data-gu="પરિવહન માટે શ્રેષ્ઠ આંતરરાષ્ટ્રીય દર મેળવો">
+                Get an Instant Free Shipping Rate Quote
+            </h3>
+            
+            <p class="text-sm md:text-base text-slate-500 leading-relaxed max-w-2xl mx-auto font-medium" data-gu="તમારા પાર્સલ માટે શ્રેષ્ઠ કસ્ટમ્સ-ક્લીયર કરાયેલા દરો મેળવવા માટે અમારું ઓનલાઇન પૂછપરછ ફોર્મ ભરો.">
+                Fill out our inquiry form to get the best customs-cleared international shipping rates for your parcel. Specify items like homemade foods, documents, or garments, and get a direct quote response.
+            </p>
+            
+            <div class="pt-4 flex flex-wrap justify-center gap-4">
+                <button class="trigger-quote-modal w-full sm:w-auto bg-gradient-to-r from-brand-gold to-amber-500 hover:from-brand-goldHover hover:to-amber-600 text-brand-navy font-extrabold px-10 py-4 rounded-full text-base tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 inline-flex items-center justify-center gap-3 group focus:outline-none" data-gu="ક્વોટ પૂછપરછ શરૂ કરો">
+                    <span>Inquire Now</span>
+                    <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+
+                <!-- Direct WhatsApp Banner Button -->
+                <a href="https://wa.me/message/JCAJYDCCX75ZL1" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold px-10 py-4 rounded-full text-base tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 inline-flex items-center justify-center gap-3 group focus:outline-none">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.262 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.63-1.03-5.118-2.905-6.993-1.876-1.875-4.357-2.903-6.997-2.904-5.431 0-9.856 4.418-9.86 9.86-.001 1.716.452 3.39 1.31 4.878l-.994 3.635 3.757-.962zm10.829-7.12c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                    </svg>
+                    <span data-gu="વોટ્સએપ ચેટ" data-en="WhatsApp Chat">WhatsApp Chat</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Footer -->
+    <footer class="bg-brand-navy text-slate-400 pt-16 pb-8 mt-auto border-t-4 border-brand-purple">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8 pb-12 border-b border-slate-800">
+                <!-- Column 1 - Brand Identity -->
+                <div class="md:col-span-4 space-y-4">
+                    <div class="flex items-center gap-2">
+                        <img src="./logo_opt.webp" alt="Shivajala Logo" class="h-10 w-auto object-contain bg-white p-1 rounded-lg">
+                        <div class="flex flex-col">
+                            <span class="text-white font-bold tracking-wider leading-none text-md">SHIVAJALA</span>
+                            <span class="text-[10px] text-brand-gold font-bold tracking-widest leading-none mt-1">INTERNATIONAL</span>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed" data-gu="શિવાજલા ઈન્ટરનેશનલ વડોદરા ખાતેથી વિશ્વભરમાં પાર્સલ અને કારગો વહન કરવા માટે એક અગ્રણી નામ છે.">
+                        Shivajala International is a premium logistics provider based in Vadodara, offering certified air and sea shipping across 200+ countries with custom clearances and packaging excellence.
+                    </p>
+                    <!-- Flag service indicators -->
+                    <div class="flex items-center gap-3 pt-2">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block" data-gu="સેવા વિસ્તારો:">Areas:</span>
+                        <span class="text-base select-none">🇬🇧 🇺🇸 🇨🇦 🇦🇺 🇦🇪</span>
+                    </div>
+                    <!-- Direct Contact Social icons -->
+                    <div class="flex flex-col gap-2.5 pt-4">
+                        <span class="text-xs font-bold text-slate-500 uppercase tracking-widest block" data-gu="સોશિયલ કનેક્ટ:">Connect:</span>
+                        <div class="flex items-center gap-3">
+                            <a href="https://wa.me/message/JCAJYDCCX75ZL1" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-emerald-600/10 text-emerald-500 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-all shadow-sm" aria-label="Chat on WhatsApp">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.59 1.977 14.113.953 11.488.953c-5.43 0-9.85 4.367-9.855 9.798-.001 1.767.466 3.491 1.354 5.02L2.007 21.84l6.04-1.586-.4.238zm11.102-6.134c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347z"/></svg>
+                            </a>
+                            <a href="https://www.instagram.com/shivjalaenterprise?igsh=M3drdGx6dndxbm11&utm_source=qr" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-rose-600/10 text-rose-500 hover:bg-gradient-to-tr hover:from-amber-500 hover:via-rose-500 hover:to-purple-600 hover:text-white flex items-center justify-center transition-all shadow-sm" aria-label="Follow on Instagram">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2 - Sitemap Links -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="text-white font-extrabold text-xs uppercase tracking-widest" data-gu="ઝડપી કડીઓ">Quick Links</h4>
+                    <ul class="space-y-2 text-xs font-semibold">
+                        <li><a href="index.html" class="hover:text-brand-gold transition-colors block" data-gu="હોમ પેજ">Home Dashboard</a></li>
+                        <li><a href="about.html" class="hover:text-brand-gold transition-colors block" data-gu="અમારા વિશે વિગત">About Enterprise</a></li>
+                        <li><a href="services.html" class="hover:text-brand-gold transition-colors block" data-gu="અમારી સેવાઓ">Services & Rates</a></li>
+                        <li><a href="contact.html" class="hover:text-brand-gold transition-colors block" data-gu="સંપર્ક કરો">Contact Details</a></li>
+                        <li>
+                            <button class="trigger-quote-modal hover:text-brand-gold transition-colors text-left focus:outline-none" data-gu="પૂછપરછ સપોર્ટ">
+                                Inquiry Support Form
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 - Vadodara Center Details -->
+                <div class="md:col-span-4 space-y-4 text-xs">
+                    <h4 class="text-white font-extrabold text-xs uppercase tracking-widest" data-gu="વડોદરા મુખ્ય કેન્દ્ર">Vadodara Main Center</h4>
+                    <div class="space-y-3 leading-relaxed">
+                        <p class="flex items-start gap-2">
+                            <span class="text-brand-gold text-sm flex-shrink-0">📍</span>
+                            <span data-gu="૧૨, શિવમ ફ્લેટ, સૂર્યદર્શન ફાટક પાસે, મંજલપુર, વડોદરા - ૩૯૦૦૧૧">12, Shivam Flat, Near Suryadarshan Fatak, Manjalpur, Vadodara - 390011, Gujarat, India</span>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <span class="text-brand-gold text-sm flex-shrink-0">📞</span>
+                            <a href="tel:+918155012450" class="hover:text-brand-gold transition-colors font-mono font-bold">+91 81550 12450</a>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <span class="text-brand-gold text-sm flex-shrink-0">💬</span>
+                            <a href="https://wa.me/message/JCAJYDCCX75ZL1" target="_blank" class="hover:text-brand-gold transition-colors font-mono font-bold text-emerald-500">Direct WhatsApp Chat</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Note -->
+            <div class="pt-8 text-center text-[10px] md:text-xs text-slate-500 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p data-gu="&copy; 2026 શિવાજલા ઈન્ટરનેશનલ. સર્વાધિકાર સુરક્ષિત. (શિવાજલા ઈન્ટરનેશનલ - વડોદરા)">&copy; 2026 Shivajala International. All Rights Reserved.</p>
+                <p class="text-slate-600 font-bold" data-gu="વિશ્વાસ અને સલામતીનું પ્રતીક">The Standards of Global Trust & Safety</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Rate Inquiry Popup Modal -->
+    <div id="quote-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-brand-navy/60 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden relative max-w-2xl w-full max-h-[90vh] flex flex-col transform scale-95 opacity-0 transition-all duration-300" id="quote-modal-content">
+            <!-- Close Button Floating Top-Right -->
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-slate-400 hover:text-brand-purple hover:bg-slate-100 p-2 rounded-full transition-colors z-20 focus:outline-none focus:ring-2 focus:ring-brand-purple" aria-label="Close modal">
+                <svg class="w-6.5 h-6.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+            <!-- Top Google-Forms-Inspired Purple/Gold Accent Banner -->
+            <div class="h-4 bg-gradient-to-r from-brand-purple via-fuchsia-800 to-brand-gold flex-shrink-0"></div>
+            
+            <!-- Modal Scrollable Body -->
+            <div class="overflow-y-auto flex-grow p-6 md:p-8 space-y-6 bg-slate-50/10">
+                <!-- Form Title & Header Area -->
+                <div class="border-b border-slate-100 pb-5 space-y-2 text-left">
+                    <div class="flex items-center gap-3">
+                        <img src="./logo_opt.webp" alt="Shivjala Logo" class="h-10 w-auto object-contain bg-white p-1 rounded-lg border border-slate-100">
+                        <div>
+                            <h3 class="text-xl md:text-2xl font-extrabold text-brand-navy font-serif tracking-tight" data-gu="શિવાજલા ઈન્ટરનેશનલ">SHIVJALA INTERNATIONAL</h3>
+                            <p class="text-xs uppercase tracking-widest text-brand-purple font-bold" data-gu="વૈશ્વિક પાર્સલ દર પૂછપરછ">Global Parcel Rate Inquiry</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-rose-500 font-bold" data-gu="* ફરજિયાત પ્રશ્ન દર્શાવે છે">* Indicates required question</p>
+                </div>
+
+                <form id="quote-form" class="space-y-6 text-left">
+                    <!-- Question 1: Full Name -->
+                    <div class="space-y-2 border border-slate-200 rounded-2xl p-5 hover:border-slate-300 transition-colors bg-white shadow-sm">
+                        <label class="block text-sm font-extrabold text-brand-navy leading-normal">
+                            <span data-gu="પૂરું નામ">Full Name</span> <span class="text-rose-500 font-bold">*</span>
+                        </label>
+                        <input type="text" id="form-name" required placeholder="Your answer" data-gu="તમારો જવાબ" class="w-full p-2.5 border-b-2 border-slate-200 focus:border-brand-purple outline-none text-sm font-semibold bg-transparent transition-colors placeholder:text-slate-400">
+                    </div>
+
+                    <!-- Question 2: WhatsApp Number -->
+                    <div class="space-y-2 border border-slate-200 rounded-2xl p-5 hover:border-slate-300 transition-colors bg-white shadow-sm">
+                        <label class="block text-sm font-extrabold text-brand-navy leading-normal">
+                            <span data-gu="વોટ્સએપ / મોબાઈલ નંબર">WhatsApp / Mobile Number</span> <span class="text-rose-500 font-bold">*</span>
+                        </label>
+                        <input type="tel" id="form-phone" required placeholder="Your answer" data-gu="તમારો જવાબ" class="w-full p-2.5 border-b-2 border-slate-200 focus:border-brand-purple outline-none text-sm font-semibold bg-transparent transition-colors placeholder:text-slate-400">
+                    </div>
+
+                    <!-- Question 3: Destination Country -->
+                    <div class="space-y-2 border border-slate-200 rounded-2xl p-5 hover:border-slate-300 transition-colors bg-white shadow-sm">
+                        <label class="block text-sm font-extrabold text-brand-navy leading-normal">
+                            <span data-gu="લક્ષ્ય દેશ (કયા દેશમાં પાર્સલ મોકલવું છે?)">Destination Country</span> <span class="text-rose-500 font-bold">*</span>
+                        </label>
+                        <input type="text" id="form-destination" required placeholder="Your answer" data-gu="તમારો જવાબ" class="w-full p-2.5 border-b-2 border-slate-200 focus:border-brand-purple outline-none text-sm font-semibold bg-transparent transition-colors placeholder:text-slate-400">
+                    </div>
+
+                    <!-- Question 4: Parcel Weight -->
+                    <div class="space-y-2 border border-slate-200 rounded-2xl p-5 hover:border-slate-300 transition-colors bg-white shadow-sm">
+                        <label class="block text-sm font-extrabold text-brand-navy leading-normal">
+                            <span data-gu="પાર્સલનું અંદાજિત વજન">Parcel Weight</span> <span class="text-rose-500 font-bold">*</span>
+                        </label>
+                        <input type="text" id="form-weight" required placeholder="Your answer" data-gu="તમારો જવાબ" class="w-full p-2.5 border-b-2 border-slate-200 focus:border-brand-purple outline-none text-sm font-semibold bg-transparent transition-colors placeholder:text-slate-400">
+                    </div>
+
+                    <!-- Question 5: What items are in the parcel? -->
+                    <div class="space-y-3 border border-slate-200 rounded-2xl p-5 hover:border-slate-300 transition-colors bg-white shadow-sm">
+                        <label class="block text-sm font-extrabold text-brand-navy leading-normal">
+                            <span data-gu="પાર્સલમાં કઈ વસ્તુઓ છે? (સામાનની વિગત)">What items are in the parcel?</span> <span class="text-rose-500 font-bold">*</span>
+                        </label>
+                        <div class="space-y-3 text-slate-700 text-sm font-medium">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" name="parcel-items" value="Homemade Food / Snacks" class="form-item-checkbox h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="group-hover:text-brand-purple transition-colors" data-gu="ઘરનો નાસ્તો / મસાલા">Homemade Food / Snacks</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" name="parcel-items" value="Sweets / Mukhwas" class="form-item-checkbox h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="group-hover:text-brand-purple transition-colors" data-gu="મીઠાઈ / મુખવાસ">Sweets / Mukhwas</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" name="parcel-items" value="Clothes / Garments" class="form-item-checkbox h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="group-hover:text-brand-purple transition-colors" data-gu="કપડાં">Clothes / Garments</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" name="parcel-items" value="Documents" class="form-item-checkbox h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="group-hover:text-brand-purple transition-colors" data-gu="દસ્તાવેજો">Documents</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" name="parcel-items" value="Commercial Cargo / Business Items" class="form-item-checkbox h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="group-hover:text-brand-purple transition-colors" data-gu="વેપારી સામાન">Commercial Cargo / Business Items</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input type="checkbox" name="parcel-items" value="Others" class="form-item-checkbox h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="group-hover:text-brand-purple transition-colors" data-gu="અન્ય">Others</span>
+                            </label>
+                            
+                            <!-- Other item text -->
+                            <div class="flex items-center gap-3 pt-1">
+                                <input type="checkbox" id="checkbox-other" name="parcel-items" value="Other" class="h-4.5 w-4.5 text-brand-purple rounded border-slate-300 focus:ring-brand-purple">
+                                <span class="text-slate-500 font-bold whitespace-nowrap" data-gu="અન્ય:">Other:</span>
+                                <input type="text" id="form-item-other-text" placeholder="Your answer" data-gu="તમારો જવાબ" class="flex-grow border-b-2 border-slate-200 focus:border-brand-purple outline-none py-1 text-sm font-semibold bg-transparent transition-colors placeholder:text-slate-400">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Question 6: Special Message -->
+                    <div class="space-y-2 border border-slate-200 rounded-2xl p-5 hover:border-slate-300 transition-colors bg-white shadow-sm">
+                        <label class="block text-sm font-extrabold text-brand-navy leading-normal" data-gu="કોઈ ખાસ સંદેશ અથવા પ્રશ્નો?">
+                            Any Special Message or Questions?
+                        </label>
+                        <textarea id="form-message" rows="3" placeholder="Your answer" data-gu="તમારો જવાબ" class="w-full p-2.5 border-b-2 border-slate-200 focus:border-brand-purple outline-none text-sm font-semibold bg-transparent transition-colors placeholder:text-slate-400"></textarea>
+                    </div>
+
+                    <!-- Submit Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <button type="submit" id="submit-quote" class="flex-1 bg-brand-purple hover:bg-brand-purpleHover text-white font-extrabold py-3.5 px-6 rounded-full text-sm tracking-wider uppercase shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5" data-gu="ક્વોટ સબમિટ કરો">
+                            Submit Quote
+                        </button>
+                        <button type="button" id="wa-inquire" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 px-6 rounded-full text-sm tracking-wider uppercase shadow-md hover:shadow-lg flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.59 1.977 14.113.953 11.488.953c-5.43 0-9.85 4.367-9.855 9.798-.001 1.767.466 3.491 1.354 5.02L2.007 21.84l6.04-1.586-.4.238zm11.102-6.134c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347z"/>
+                            </svg>
+                            <span data-gu="વોટ્સએપ પૂછપરછ">WhatsApp Inquiry</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Interactive Script -->
+    <script src="script.js"></script>
+</body>
+</html>
